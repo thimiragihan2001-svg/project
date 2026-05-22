@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "424806447500",
+    "firebase_url": "https://asas-4c102-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "asas-4c102",
+    "storage_bucket": "asas-4c102.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:424806447500:android:cf7d113ec2dece4a8cfea9",
+        "android_client_info": {
+          "package_name": "com.example.smart_aquarium"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTo2xr9o9COeFNfR8LoA-bIQrRS6z7Y7s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
